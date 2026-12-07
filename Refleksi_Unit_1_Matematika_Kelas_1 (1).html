@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refleksi Unit 1 - Matematika Kelas 1</title>
+<style>
+:root{--blue:#3478d4;--blue2:#eaf4ff;--navy:#244f91;--yellow:#ffe59a;--green:#dff5e8;--ink:#24364b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;background:linear-gradient(135deg,#e8f4ff,#f8fbff 55%,#eaf5ff);color:var(--ink);min-height:100vh}
+.wrap{max-width:900px;margin:28px auto;padding:18px}
+.sheet{background:#fff;border:3px solid #c7e0ff;border-radius:28px;box-shadow:0 12px 35px #4b83bd22;overflow:hidden}
+header{background:linear-gradient(120deg,#3478d4,#5b9ce8);color:white;padding:28px 30px;text-align:center;position:relative}
+header:after{content:"✦  ✧  ★  ✧  ✦";display:block;font-size:22px;letter-spacing:10px;margin-top:10px;color:#ffe9a8}
+h1{font-size:clamp(25px,5vw,36px);margin:0 0 8px}
+header p{margin:0;font-size:16px}
+main{padding:26px clamp(16px,4vw,38px) 34px}
+.intro{background:#f0f7ff;border-radius:18px;padding:16px 18px;margin-bottom:22px;line-height:1.5}
+h2{font-size:21px;color:var(--navy);margin:25px 0 12px}
+.skill{border:2px solid #d6e8fb;border-radius:18px;padding:17px;margin:14px 0;background:#fcfeff}
+.skill p{font-weight:700;margin:0 0 14px;font-size:17px}
+.choices{display:flex;gap:12px;flex-wrap:wrap}
+.choice{flex:1;min-width:145px;display:flex;align-items:center;gap:10px;border:2px solid #d7e4f2;border-radius:16px;padding:10px;background:white;cursor:pointer;transition:.18s}
+.choice:hover{transform:translateY(-2px);border-color:var(--blue)}
+.choice input{position:absolute;opacity:0}
+.dot{width:27px;height:27px;border:3px solid #b6c9dd;border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+.dot:after{content:"";width:13px;height:13px;background:transparent;border-radius:50%}
+.choice input:checked + .dot{border-color:var(--blue)}
+.choice input:checked + .dot:after{background:var(--blue)}
+.choice:has(input:checked){background:#eef6ff;border-color:var(--blue)}
+.choice span:last-child{font-size:14px;font-weight:700}
+.emotion{font-size:22px}
+.field{margin:15px 0}
+label.fieldlabel{display:block;font-weight:700;color:var(--navy);margin-bottom:8px}
+textarea,input[type=text]{width:100%;border:2px solid #d6e8fb;border-radius:13px;padding:13px;font:inherit;outline:none;background:#fbfdff}
+textarea{min-height:72px;resize:vertical}
+textarea:focus,input[type=text]:focus{border-color:var(--blue);box-shadow:0 0 0 3px #3478d41a}
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+button{border:0;border-radius:14px;padding:13px 19px;font-size:15px;font-weight:700;cursor:pointer}
+.primary{background:var(--blue);color:white}
+.secondary{background:#edf4fc;color:var(--navy)}
+button:hover{filter:brightness(.97);transform:translateY(-1px)}
+#result{display:none;margin-top:22px;padding:18px;border-radius:17px;background:#f0f8ff;border:2px dashed #8ab8ed;line-height:1.55}
+#result h3{margin:0 0 8px;color:var(--navy)}
+footer{text-align:center;color:#66809c;font-size:12px;padding:0 15px 22px}
+@media(max-width:560px){.choices{flex-direction:column}.choice{min-width:100%}.wrap{padding:10px;margin:8px auto}header{padding:24px 15px}main{padding:18px 14px 25px}}
+@media print{body{background:white}.wrap{margin:0;padding:0}.sheet{box-shadow:none;border:1px solid #aaa}.buttons{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="sheet">
+<header>
+<h1>🌟 Refleksi Unit 1 🌟</h1>
+<p>Ayo ceritakan apa yang sudah kamu pelajari!</p>
+</header>
+<main>
+<div class="intro">Hai, teman hebat! 😊 Pilih satu lingkaran pada setiap bagian sesuai dengan perasaanmu. Tidak apa-apa jika masih belum paham. Kita belajar sedikit demi sedikit, ya!</div>
+<h2>🎯 Bagaimana pemahamanmu?</h2>
+<div class="skill">
+<p>1. Aku bisa menyortir dan mengelompokkan benda.</p>
+<div class="choices">
+<label class="choice"><input type="radio" name="s1" value="Belum paham"><span class="dot"></span><span><span class="emotion">🌱</span> Belum paham</span></label>
+<label class="choice"><input type="radio" name="s1" value="Mulai paham"><span class="dot"></span><span><span class="emotion">🙂</span> Mulai paham</span></label>
+<label class="choice"><input type="radio" name="s1" value="Sudah paham"><span class="dot"></span><span><span class="emotion">🌟</span> Sudah paham</span></label>
+</div></div>
+<div class="skill">
+<p>2. Aku bisa menghitung banyak benda di setiap kelompok.</p>
+<div class="choices">
+<label class="choice"><input type="radio" name="s2" value="Belum paham"><span class="dot"></span><span><span class="emotion">🌱</span> Belum paham</span></label>
+<label class="choice"><input type="radio" name="s2" value="Mulai paham"><span class="dot"></span><span><span class="emotion">🙂</span> Mulai paham</span></label>
+<label class="choice"><input type="radio" name="s2" value="Sudah paham"><span class="dot"></span><span><span class="emotion">🌟</span> Sudah paham</span></label>
+</div></div>
+<div class="skill">
+<p>3. Aku bisa membuat dan membaca turus.</p>
+<div class="choices">
+<label class="choice"><input type="radio" name="s3" value="Belum paham"><span class="dot"></span><span><span class="emotion">🌱</span> Belum paham</span></label>
+<label class="choice"><input type="radio" name="s3" value="Mulai paham"><span class="dot"></span><span><span class="emotion">🙂</span> Mulai paham</span></label>
+<label class="choice"><input type="radio" name="s3" value="Sudah paham"><span class="dot"></span><span><span class="emotion">🌟</span> Sudah paham</span></label>
+</div></div>
+<h2>💬 Ceritakan pengalamanmu</h2>
+<div class="field"><label class="fieldlabel" for="like">Bagian yang paling aku sukai:</label><textarea id="like" placeholder="Contoh: Mengelompokkan benda berdasarkan warna."></textarea></div>
+<div class="field"><label class="fieldlabel" for="confuse">Bagian yang masih membuatku bingung:</label><textarea id="confuse" placeholder="Tuliskan atau ceritakan bagian yang masih sulit."></textarea></div>
+<div class="field"><label class="fieldlabel" for="home">Di rumah, aku bisa menyortir:</label><input id="home" type="text" placeholder="Contoh: mainan, sendok, atau kaus kaki."></div>
+<div class="buttons">
+<button class="primary" onclick="showResult()">Lihat refleksiku ✨</button>
+<button class="secondary" onclick="window.print()">Cetak refleksi</button>
+<button class="secondary" onclick="resetForm()">Ulangi</button>
+</div>
+<div id="result" aria-live="polite"><h3>Hasil refleksimu 💙</h3><div id="summary"></div><p><strong>Pesan untukmu:</strong> Terima kasih sudah berusaha! Terus berlatih, ya. Jika ada bagian yang belum kamu pahami, mintalah bantuan guru atau teman.</p></div>
+</main>
+<footer>Matematika • Analisis Data dan Peluang • Kelas 1 SD/MI</footer>
+</div></div>
+<script>
+function showResult(){
+ const names=["Menyortir dan mengelompokkan benda","Menghitung banyak benda di setiap kelompok","Membuat dan membaca turus"];
+ let lines=[],missing=[];
+ for(let i=1;i<=3;i++){
+  const chosen=document.querySelector('input[name="s'+i+'"]:checked');
+  if(!chosen){alert("Yuk, pilih lingkaran untuk ketiga pernyataan terlebih dahulu.");return;}
+  lines.push("<li><b>"+names[i-1]+":</b> "+chosen.value+"</li>");
+  if(chosen.value!=="Sudah paham") missing.push(names[i-1].toLowerCase());
+ }
+ const like=document.getElementById("like").value.trim()||"Belum diisi";
+ const confuse=document.getElementById("confuse").value.trim()||"Belum diisi";
+ const home=document.getElementById("home").value.trim()||"Belum diisi";
+ document.getElementById("summary").innerHTML="<ul>"+lines.join("")+"</ul><p><b>Bagian yang paling disukai:</b> "+escapeHTML(like)+"</p><p><b>Bagian yang masih membingungkan:</b> "+escapeHTML(confuse)+"</p><p><b>Benda yang bisa disortir di rumah:</b> "+escapeHTML(home)+"</p>";
+ document.getElementById("result").style.display="block";
+ document.getElementById("result").scrollIntoView({behavior:"smooth",block:"center"});
+}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function resetForm(){document.querySelectorAll('input[type=radio]').forEach(x=>x.checked=false);document.querySelectorAll('textarea,input[type=text]').forEach(x=>x.value="");document.getElementById("result").style.display="none";}
+</script>
+</body></html>
